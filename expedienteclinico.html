@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Archivo Clínico</title>
+
+<style>
+body{
+    font-family: Arial;
+    background:#e0f2fe;
+    margin:0;
+    padding:20px;
+}
+
+
+.formulario{
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    max-width:500px;
+    margin:auto;
+    box-shadow:0 10px 20px rgba(0,0,0,0.1);
+}
+
+input, select{
+    width:100%;
+    padding:8px;
+    margin:5px 0 10px;
+}
+
+
+button{
+    background:#2563eb;
+    color:white;
+    border:none;
+    padding:10px;
+    width:100%;
+    border-radius:8px;
+}
+
+
+.expediente{
+    display:none;
+    background:white;
+    margin-top:30px;
+    padding:20px;
+    border-radius:10px;
+    max-width:600px;
+    margin:auto;
+    box-shadow:0 10px 20px rgba(0,0,0,0.1);
+}
+</style>
+</head>
+
+<body>
+
+<h2 style="text-align:center;">Archivo Clínico del Paciente</h2>
+
+<div class="formulario">
+<form id="formPaciente">
+
+<label>Nombre:</label>
+<input type="text" id="nombre" required>
+
+<label>Edad:</label>
+<input type="number" id="edad" required>
+
+<label>Sexo:</label>
+<select id="sexo">
+<option>Masculino</option>
+<option>Femenino</option>
+</select>
+
+<label>Teléfono:</label>
+<input type="text" id="telefono">
+
+<label>Especialidad:</label>
+<select id="especialidad">
+<option>Medicina General</option>
+<option>Otorrinolaringología</option>
+<option>Traumatología</option>
+<option>Salud Mental</option>
+</select>
+
+<label>Síntomas:</label>
+<input type="text" id="sintomas">
+
+<label>Diagnóstico preliminar:</label>
+<input type="text" id="diagnostico">
+
+<button type="submit">Generar Expediente</button>
+
+</form>
+</div>
+
+
+<div class="expediente" id="expediente">
+    <h3>Expediente Clínico</h3>
+    <p><strong>Nombre:</strong> <span id="rNombre"></span></p>
+    <p><strong>Edad:</strong> <span id="rEdad"></span></p>
+    <p><strong>Sexo:</strong> <span id="rSexo"></span></p>
+    <p><strong>Teléfono:</strong> <span id="rTelefono"></span></p>
+    <p><strong>Especialidad:</strong> <span id="rEspecialidad"></span></p>
+    <p><strong>Síntomas:</strong> <span id="rSintomas"></span></p>
+    <p><strong>Diagnóstico:</strong> <span id="rDiagnostico"></span></p>
+</div>
+
+<script>
+document.getElementById("formPaciente").addEventListener("submit", function(e){
+    e.preventDefault();
+
+    document.getElementById("rNombre").textContent = nombre.value;
+    document.getElementById("rEdad").textContent = edad.value;
+    document.getElementById("rSexo").textContent = sexo.value;
+    document.getElementById("rTelefono").textContent = telefono.value;
+    document.getElementById("rEspecialidad").textContent = especialidad.value;
+    document.getElementById("rSintomas").textContent = sintomas.value;
+    document.getElementById("rDiagnostico").textContent = diagnostico.value;
+
+    document.getElementById("expediente").style.display = "block";
+});
+</script>
+<a href="index.html">Regresar al inicio</a>            <hr>    <br>
+    <a href="cita.html">AGENDA TU CITA</a>
+</body>
+</html>

@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Agendar Cita</title>
+
+<style>
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(90deg, rgb(132, 130, 248) 8%, rgb(132, 130, 248) 30%, rgba(132, 130, 248) 68%, rgb(132, 130, 248) 93%);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    margin:0;
+}
+
+.card{
+    width:350px;
+    background: radial-gradient(circle, rgb(255, 255, 255) 0%, rgb(255, 255, 255) 100%);
+    border-radius:20px;
+    overflow:hidden;
+    box-shadow:0 10px 25px rgba(0, 0, 0, 0.15);
+    transition:transform .3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card img{
+    width:100%;
+    height:180px;
+    object-fit:cover;
+}
+
+.card-content{
+    padding:20px;
+}
+
+.card h2{
+    margin-bottom:15px;
+    text-align:center;
+    color:#1e40af;
+}
+
+.card label{
+    font-size:14px;
+    font-weight:bold;
+}
+
+.card input, .card select{
+    width:100%;
+    padding:8px;
+    margin:5px 0 10px;
+    border-radius:8px;
+    border:1px solid #ccc;
+}
+
+.card button{
+    margin-top:10px;
+    padding:12px;
+    border:none;
+    border-radius:10px;
+    background:#0050ff;
+    color:#ffffff;
+    cursor:pointer;
+    transition:background .3s;
+    width:100%;
+    font-weight:bold;
+}
+
+.card button:hover{
+    background:#003bb5;
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+    <img src="Agendar-cita.jpg" alt="imagen">
+
+    <div class="card-content">
+        <h2>Agendar Cita Médica</h2>
+
+        <form action="index.html">
+
+            <label>Nombre completo:</label>
+            <input type="text" placeholder="Ingresa tu nombre" required>
+
+            <label>Correo electrónico:</label>
+            <input type="email" placeholder="Correo electrónico" required>
+
+            <label>Teléfono:</label>
+            <input type="tel" placeholder="Número de teléfono" required>
+
+            <label>Especialidad:</label>
+            <select required>
+                <option value="">Selecciona una opción</option>
+                <option>Medicina General</option>
+                <option>Cardiología</option>
+                <option>Otorrinolaringología</option>
+                <option>Traumatología</option>
+                <option>Psicología</option>
+            </select>
+
+            <label>Fecha:</label>
+            <input type="date" required>
+
+            <label>Hora:</label>
+            <input type="time" required>
+
+            <button type="submit">AGENDAR CITA</button>
+    
+        </form>
+    </div>
+   <a href="index.html" class="regresar">Regresar al inicio</a>
+</div>
+
+</body>
+</html>
